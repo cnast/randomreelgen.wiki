@@ -1,12 +1,12 @@
 ##Structure of a reel
 
-*A reel is written in 4/4 time.
-*A tune has 2 turns.
-*A turn has 2 lines.
-*A line has 4 measures.
-*A measure has a total of four counts.
-*A measure contains notes.
-*A note has duration and tone.
+    *A reel is written in 4/4 time.
+    *A tune has 2 turns.
+    *A turn has 2 lines.
+    *A line has 4 measures.
+    *A measure has a total of four counts.
+    *A measure contains notes.
+    *A note has duration and tone.
 
 ##Structure of tone
 
